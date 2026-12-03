@@ -1,4 +1,30 @@
 ﻿data,nome_garagem,modulo_serial,acao,equipamento
+2 de dez. de 2026,Gato Preto,28866,Substituição do Chicote Elétrico,switch NX6020
+2 de dez. de 2026,Gato Preto,28955,Substituição Diodo S1B (D2),switch NX6020
+1 de dez. de 2026,Gato Preto,28065,Configuração de Firmware - Sem defeito,TDM NX6010
+1 de dez. de 2026,Gato Preto,29755,Configuração de Firmware - Sem defeito,TDM NX6010
+1 de dez. de 2026,Gato Preto,29813,Configuração de Firmware - Sem defeito,TDM NX6010
+1 de dez. de 2026,Gato Preto,29853,Configuração de Firmware - Sem defeito,TDM NX6010
+1 de dez. de 2026,Gato Preto,29887,Configuração de Firmware - Sem defeito,TDM NX6010
+1 de dez. de 2026,Gato Preto,29893,Configuração de Firmware - Sem defeito,UCP NX6000
+1 de dez. de 2026,Gato Preto,29913,Configuração de Firmware - Sem defeito,TDM NX6010
+1 de dez. de 2026,Gato Preto,29953,Configuração de Firmware - Sem defeito,TDM NX6010
+1 de dez. de 2026,Gato Preto,29983,Configuração de Firmware - Sem defeito,TDM NX6010
+1 de dez. de 2026,Gato Preto,30038,Configuração de Firmware - Sem defeito,TDM NX6010
+1 de dez. de 2026,Gato Preto,30040,Configuração de Firmware - Sem defeito,TDM NX6010
+1 de dez. de 2026,Gato Preto,36685,Configuração de Firmware - Sem defeito,TDM NX6010
+30 de nov. de 2026,Gato Preto,28010,Substituição da Raspberry Pi,TDM NX6010
+30 de nov. de 2026,Gato Preto,29926,CN2 substituição do chicote,TDM NX6010
+30 de nov. de 2026,Gato Preto,30007,CN2 substituição do chicote,TDM NX6010
+27 de nov. de 2026,Gato Preto,29725,Configuração de Firmware - Sem defeito,TDM NX6010
+27 de nov. de 2026,Gato Preto,29752,Configuração de Firmware - Sem defeito,TDM NX6010
+27 de nov. de 2026,Gato Preto,29772,Configuração de Firmware - Sem defeito,TDM NX6010
+27 de nov. de 2026,Gato Preto,29843,Atualizado Para Catraca,TDM NX6010
+27 de nov. de 2026,Gato Preto,29923,Configuração de Firmware - Sem defeito,TDM NX6010
+27 de nov. de 2026,Gato Preto,30083,Substituição do Chip,UCP NX6000
+26 de nov. de 2026,Gato Preto,29009,Substituição do Conversor de Tensão XL6009,switch NX6020
+26 de nov. de 2026,Gato Preto,29834,Configuração de Firmware - Sem defeito,TDM NX6010
+26 de nov. de 2026,Gato Preto,29927,Configuração de Firmware - Sem defeito,TDM NX6010
 25 de nov. de 2026,Gato Preto,28846,Substituição do Chicote Elétrico,switch NX6020
 25 de nov. de 2026,Gato Preto,28900,Substituição do Chicote Elétrico,switch NX6020
 25 de nov. de 2026,Gato Preto,28910,Substituição do Chicote Elétrico,switch NX6020
